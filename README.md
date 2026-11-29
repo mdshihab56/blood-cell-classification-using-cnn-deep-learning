@@ -351,7 +351,7 @@ Dataset access, attribution and licensing requirements should be verified agains
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 A practical Deep Learning and Computer Vision learning project exploring image classification, CNN architectures, preprocessing and model evaluation.
 
