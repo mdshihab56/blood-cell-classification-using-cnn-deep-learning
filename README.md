@@ -1,12 +1,15 @@
 #  Blood Cell Classification using CNN
 
-<img width="1663" height="966" alt="Screenshot (5244)" src="https://github.com/user-attachments/assets/ba50f17e-7cff-46ca-ae03-5222cd810fd8" />
+<img width="1278" height="640" alt="Blood Cell Classification using CNN_1" src="https://github.com/user-attachments/assets/19e0e406-f790-4506-b565-64c2f93d7e05" />
 
 ### Deep Learning | Computer Vision | Image Classification
 
 A Deep Learning image classification project implementing a custom Convolutional Neural Network (CNN) to classify microscopic white blood cell images into four categories: Eosinophils, Lymphocytes, Monocytes and Neutrophils.
 
 Developed using Python, TensorFlow/Keras and Google Colab, this project explores the complete Computer Vision workflow, including dataset acquisition, exploratory data analysis, preprocessing, augmentation, CNN development, model training, evaluation and prediction.
+
+
+<img width="1663" height="966" alt="Screenshot (5244)" src="https://github.com/user-attachments/assets/ff5a69f0-10c7-4e9f-818d-74dad7ca88c8" />
 
 ---
 
