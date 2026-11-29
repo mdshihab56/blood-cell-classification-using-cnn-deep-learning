@@ -1,5 +1,7 @@
 #  Blood Cell Classification using CNN
 
+<img width="1663" height="966" alt="Screenshot (5244)" src="https://github.com/user-attachments/assets/ba50f17e-7cff-46ca-ae03-5222cd810fd8" />
+
 ### Deep Learning | Computer Vision | Image Classification
 
 A Deep Learning image classification project implementing a custom Convolutional Neural Network (CNN) to classify microscopic white blood cell images into four categories: Eosinophils, Lymphocytes, Monocytes and Neutrophils.
