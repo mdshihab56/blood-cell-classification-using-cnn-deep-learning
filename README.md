@@ -1,122 +1,127 @@
-#  CNN-Learning-Lab
-### Deep Learning | Computer Vision | CNN Experiments
+#  Blood Cell Classification using CNN
 
-A practical learning and experimentation repository dedicated to Convolutional Neural Networks (CNNs), Deep Learning and Computer Vision. This repository documents hands-on experiments involving image classification, image preprocessing, model development, training, evaluation and visualization using Python and TensorFlow/Keras.
+### Deep Learning | Computer Vision | Image Classification
 
-The objective is to build a strong theoretical and practical foundation in Computer Vision through reproducible experiments, notebook-based projects and systematic model evaluation.
+A Deep Learning image classification project implementing a custom Convolutional Neural Network (CNN) to classify microscopic white blood cell images into four categories: Eosinophils, Lymphocytes, Monocytes and Neutrophils.
 
----
-
-##  Repository Overview
-
-**CNN-Learning-Lab** is an evolving collection of practical Deep Learning projects designed to explore how neural networks learn from visual data.
-
-The repository focuses on implementing, understanding and evaluating CNN-based architectures rather than simply using pretrained models or treating model predictions as black-box outputs.
-
-Projects are developed primarily using Google Colab, Python, TensorFlow and Keras, with datasets sourced from public platforms such as Kaggle.
-
-###  Objectives
-
-- Understand the fundamentals of Convolutional Neural Networks.
-- Explore image preprocessing and data preparation techniques.
-- Implement CNN architectures from scratch.
-- Experiment with data augmentation.
-- Understand training, validation and testing workflows.
-- Analyze model performance using appropriate evaluation metrics.
-- Explore overfitting, generalization and model optimization.
-- Develop practical Computer Vision projects.
-- Explore advanced techniques such as Transfer Learning and Explainable AI.
+Developed using Python, TensorFlow/Keras and Google Colab, this project explores the complete Computer Vision workflow, including dataset acquisition, exploratory data analysis, preprocessing, augmentation, CNN development, model training, evaluation and prediction.
 
 ---
 
-##  Current Project: Blood Cell Classification using CNN
+##  Project Overview
 
-The first project in this repository explores the classification of microscopic white blood cell images using a custom Convolutional Neural Network built with TensorFlow and Keras.
+This project demonstrates the implementation of a custom CNN for multiclass image classification using microscopic blood cell images obtained from Kaggle.
 
-The model is trained to classify images into four white blood cell categories.
+The objective is to explore how Convolutional Neural Networks learn visual features from images and use those features to distinguish between different cell categories.
 
-### Cell Categories
+The experiment covers a complete image classification pipeline, from dataset preparation to model evaluation and custom image prediction.
 
-| Class | Description |
+###  Project Objectives
+
+- Explore a real-world image classification dataset.
+- Perform Exploratory Data Analysis (EDA).
+- Prepare and preprocess image data.
+- Implement data augmentation.
+- Build a custom CNN architecture using TensorFlow/Keras.
+- Train and validate the neural network.
+- Evaluate performance using classification metrics.
+- Visualize training performance and model predictions.
+- Understand CNN feature extraction and image classification.
+
+---
+
+##  Classification Categories
+
+The model classifies images into four white blood cell categories:
+
+| Cell Type | Description |
 |---|---|
 | Eosinophil | White blood cell associated with immune responses, including allergic reactions and parasite defense. |
 | Lymphocyte | White blood cell involved in adaptive immune responses. |
 | Monocyte | White blood cell involved in immune defense and cellular cleanup. |
 | Neutrophil | White blood cell involved in responding to infections and inflammation. |
 
-### Project Workflow
-
-1. Download the dataset directly from Kaggle using the Kaggle API.
-2. Extract and inspect the dataset.
-3. Perform Exploratory Data Analysis (EDA).
-4. Visualize image samples and class distributions.
-5. Prepare image paths and numerical labels.
-6. Resize images and prepare TensorFlow data pipelines.
-7. Apply image augmentation.
-8. Build a custom CNN architecture.
-9. Compile and train the model.
-10. Monitor training and validation performance.
-11. Evaluate the model on test data.
-12. Generate a classification report and confusion matrix.
-13. Perform predictions on uploaded images.
-14. Visualize predicted class probabilities.
-15. Save the trained model for future use.
-
 ---
 
-##  Dataset Information
+##  Dataset
 
 **Dataset Name:** Blood Cell Images
 
-**Dataset Creator / Kaggle Publisher:** Paul Mooney
+**Dataset Publisher:** Paul Mooney
 
-**Dataset Source:** Kaggle
+**Platform:** Kaggle
 
-**Dataset Link:**  
-https://www.kaggle.com/datasets/paultimothymooney/blood-cells
+**Dataset Link:** https://www.kaggle.com/datasets/paultimothymooney/blood-cells
 
-The dataset contains microscopic images of four white blood cell categories:
+The dataset contains microscopic images of four white blood cell categories.
+
+The Kaggle dataset description reports approximately 12,500 augmented images and also describes a collection of original images with annotations.
+
+### Dataset Classes
 
 - Eosinophil
 - Lymphocyte
 - Monocyte
 - Neutrophil
 
-The Kaggle dataset description reports approximately 12,500 augmented images, along with an additional collection of original images with annotations.
+### Dataset Acquisition
 
-The dataset is used for educational image classification experimentation.
+The dataset is downloaded directly into Google Colab using the Kaggle API.
 
-### Dataset Access
+The notebook includes the steps for configuring Kaggle credentials, downloading the dataset, extracting the archive and preparing the images for training.
 
-The dataset is downloaded directly within Google Colab using the Kaggle API. The notebook does not require manually downloading and uploading the dataset archive.
-
-Users must configure their own Kaggle API credentials to access the dataset.
+The dataset is not redistributed in this repository.
 
 ---
 
-##  Technologies & Libraries
+##  Technologies Used
 
-| Technology | Application |
+| Technology | Purpose |
 |---|---|
 | Python | Programming language |
-| Google Colab | Cloud notebook environment |
-| Kaggle API | Dataset acquisition |
+| Google Colab | Cloud development and GPU environment |
+| Kaggle API | Dataset download |
 | TensorFlow | Deep Learning framework |
-| Keras | Neural network construction and training |
-| NumPy | Numerical computing |
-| Pandas | Data organization and analysis |
-| Matplotlib | Data and training visualization |
+| Keras | CNN construction and training |
+| NumPy | Numerical operations |
+| Pandas | Dataset organization and analysis |
+| Matplotlib | Visualization |
 | Seaborn | Statistical visualization |
-| PIL / Pillow | Image processing |
-| Scikit-learn | Evaluation metrics and data splitting |
+| Pillow (PIL) | Image processing |
+| Scikit-learn | Data splitting and evaluation metrics |
+
+---
+
+##  Project Workflow
+
+The project follows the workflow below:
+
+1. Configure the Kaggle API.
+2. Download the dataset directly into Google Colab.
+3. Extract and inspect the dataset.
+4. Perform exploratory data analysis.
+5. Visualize class distributions and image samples.
+6. Encode class labels.
+7. Prepare training, validation and testing datasets.
+8. Resize images to 128 × 128 pixels.
+9. Build TensorFlow data pipelines.
+10. Apply data augmentation.
+11. Build a custom CNN.
+12. Compile and train the model.
+13. Monitor training and validation performance.
+14. Evaluate the model using test data.
+15. Generate a classification report and confusion matrix.
+16. Test the model using uploaded images.
+17. Visualize prediction probabilities.
+18. Save the trained model.
 
 ---
 
 ##  CNN Architecture
 
-The project implements a custom CNN using TensorFlow/Keras.
+The model uses a custom Convolutional Neural Network built with TensorFlow/Keras.
 
-### Architecture Overview
+### Architecture
 
 ```text
 Input Image (128 × 128 × 3)
@@ -128,26 +133,22 @@ Data Augmentation
 Rescaling (1/255)
         │
         ▼
-Convolutional Block 1
-Conv2D (32 filters, 3×3)
+Conv2D (32 Filters, 3×3)
 Batch Normalization
 MaxPooling2D
         │
         ▼
-Convolutional Block 2
-Conv2D (64 filters, 3×3)
+Conv2D (64 Filters, 3×3)
 Batch Normalization
 MaxPooling2D
         │
         ▼
-Convolutional Block 3
-Conv2D (128 filters, 3×3)
+Conv2D (128 Filters, 3×3)
 Batch Normalization
 MaxPooling2D
         │
         ▼
-Convolutional Block 4
-Conv2D (256 filters, 3×3)
+Conv2D (256 Filters, 3×3)
 Batch Normalization
 MaxPooling2D
         │
@@ -155,122 +156,111 @@ MaxPooling2D
 Global Average Pooling
         │
         ▼
-Dense (128 units, ReLU)
+Dense (128, ReLU)
         │
         ▼
 Dropout (0.5)
         │
         ▼
-Dense (4 units, Softmax)
+Dense (4, Softmax)
         │
         ▼
-Predicted Blood Cell Class
+Predicted Class
 ```
 
 ### Architecture Components
 
-**Conv2D:** Extracts spatial features from images through learnable convolutional filters.
-
-**ReLU:** Introduces non-linearity to the network.
-
-**Batch Normalization:** Helps stabilize the training process.
-
-**MaxPooling2D:** Reduces spatial dimensions while retaining important feature information.
-
-**Global Average Pooling:** Reduces feature maps into a compact feature representation.
-
-**Dense:** Learns relationships between extracted features for classification.
-
-**Dropout:** Helps reduce overfitting during training.
-
-**Softmax:** Produces a probability distribution across the four classes.
-
----
-
-##  Experimental Configuration
-
-| Parameter | Configuration |
+| Component | Function |
 |---|---|
-| Input Image Size | 128 × 128 |
-| Input Channels | 3 (RGB) |
-| Number of Classes | 4 |
-| Batch Size | 32 |
-| Maximum Epochs | 30 |
-| Optimizer | Adam |
-| Initial Learning Rate | 0.001 |
-| Loss Function | Sparse Categorical Crossentropy |
-| Activation Function | ReLU |
-| Output Activation | Softmax |
-| Data Augmentation | Random horizontal flip, vertical flip and rotation |
-| Early Stopping | Enabled |
-| Learning Rate Scheduling | ReduceLROnPlateau |
-| Model Checkpointing | Enabled |
-
-The experimental parameters may be modified to compare different training configurations and model performance.
+| Conv2D | Extracts image features through convolutional filters. |
+| ReLU | Introduces non-linearity. |
+| Batch Normalization | Helps stabilize training. |
+| MaxPooling2D | Reduces spatial dimensions. |
+| GlobalAveragePooling2D | Converts feature maps into a compact feature vector. |
+| Dense | Learns relationships between extracted features. |
+| Dropout | Helps reduce overfitting. |
+| Softmax | Produces class probabilities. |
 
 ---
 
-##  Model Evaluation
+##  Model Configuration
 
-The model is evaluated using multiple metrics to provide a more comprehensive understanding of its performance.
+| Parameter | Value |
+|---|---|
+| Input image size | 128 × 128 |
+| Input channels | 3 (RGB) |
+| Number of classes | 4 |
+| Batch size | 32 |
+| Maximum epochs | 30 |
+| Optimizer | Adam |
+| Learning rate | 0.001 |
+| Loss function | Sparse categorical crossentropy |
+| Activation | ReLU |
+| Output activation | Softmax |
+| Data augmentation | Horizontal flip, vertical flip and rotation |
+| Early stopping | Enabled |
+| Learning rate reduction | Enabled |
+| Model checkpointing | Enabled |
 
-### Evaluation Metrics
+These settings represent the initial experimental configuration and may be modified during further experiments.
+
+---
+
+##  Training Performance
+
+Training and validation accuracy and loss are visualized throughout the training process.
+
+The visualization helps monitor learning behavior, convergence and potential overfitting.
+
+### Accuracy & Loss
+
+![CNN Training Performance](results/training_performance.png)
+
+The graph illustrates the training and validation accuracy and loss curves across the training epochs.
+
+The visualization includes the best validation accuracy epoch and the lowest validation loss epoch.
+
+*The graph will be updated after the model has been trained.*
+
+---
+
+##  Evaluation Metrics
+
+The model is evaluated using the following metrics:
 
 - **Accuracy:** Overall proportion of correctly classified images.
-- **Precision:** Measures the correctness of positive predictions for a class.
-- **Recall:** Measures the ability to identify samples belonging to a class.
+- **Precision:** Correctness of predictions for each class.
+- **Recall:** Ability to identify samples belonging to each class.
 - **F1-score:** Harmonic mean of precision and recall.
-- **Confusion Matrix:** Visualizes class-wise correct and incorrect predictions.
+- **Confusion Matrix:** Class-wise prediction analysis.
 
-### Visualizations
+### Confusion Matrix
 
-The notebook includes:
+The confusion matrix visualizes the distribution of correct and incorrect predictions across the four classes.
 
-- Class distribution plot
-- Sample image visualization
-- Augmentation examples
-- CNN architecture visualization
-- Training accuracy graph
-- Validation accuracy graph
-- Training loss graph
-- Validation loss graph
-- Confusion matrix
-- Prediction probability chart
+![Confusion Matrix](results/confusion_matrix.png)
 
-Actual results will be documented after training and evaluation.
+*Add the generated confusion matrix after completing the evaluation.*
 
 ---
 
-##  Repository Structure
+##  Prediction Examples
 
-```text
-CNN-Learning-Lab/
-│
-├── README.md
-│
-├── projects/
-│   │
-│   └── blood-cell-classification/
-│       │
-│       ├── blood_cell_classification_cnn.ipynb
-│       ├── README.md
-│       ├── results/
-│       │   ├── training_accuracy.png
-│       │   ├── training_loss.png
-│       │   ├── confusion_matrix.png
-│       │   └── prediction_examples.png
-│       │
-│       └── models/
-│           └── README.md
-│
-├── experiments/
-│   └── README.md
-│
-└── resources/
-    └── README.md
-```
+The trained model supports prediction on uploaded images.
 
-*The structure will evolve as additional projects and experiments are added.*
+The notebook allows users to:
+
+- Upload a blood cell image.
+- Preprocess the image.
+- Perform inference using the trained CNN.
+- Display the predicted cell category.
+- View predicted probabilities for all four classes.
+
+### Prediction Visualization
+
+![Prediction Examples](results/prediction_examples.png)
+
+*Add prediction screenshots after running the notebook.*
 
 ---
 
@@ -278,91 +268,95 @@ CNN-Learning-Lab/
 
 ### 1. Open the Notebook
 
-The project is designed to run in Google Colab.
+Open the notebook in Google Colab:
 
-Open the notebook and select a GPU runtime if available.
+`blood_cell_classification_cnn.ipynb`
 
-### 2. Configure Kaggle API Credentials
+Select a GPU runtime if available.
 
-Create a Kaggle API token through your Kaggle account settings.
+### 2. Configure Kaggle
 
-Upload the `kaggle.json` file into the Colab runtime and configure the API credentials.
+Create a Kaggle API token through your Kaggle account settings and upload the `kaggle.json` file into your Colab runtime.
+
+The notebook includes the necessary API configuration steps.
 
 ### 3. Download the Dataset
 
-The notebook uses the Kaggle API to download and extract the dataset directly into the Colab environment.
+The dataset is downloaded and extracted directly through the Kaggle API.
 
-### 4. Run the Notebook
+No manual dataset upload is required.
 
-Execute the notebook cells sequentially to perform:
+### 4. Execute the Notebook
 
-- Dataset preparation
-- Image preprocessing
-- CNN construction
-- Model training
-- Evaluation
-- Prediction
+Run the notebook cells sequentially to:
+
+- Explore the dataset.
+- Prepare the images.
+- Train the CNN.
+- Evaluate model performance.
+- Generate visualizations.
+- Test predictions.
 
 ### 5. Experiment
 
-Modify the model architecture, image size, batch size, augmentation and training parameters to explore their impact on model performance.
+Experiment with:
+
+- CNN architecture.
+- Image size.
+- Batch size.
+- Learning rate.
+- Number of epochs.
+- Data augmentation.
+- Optimizers.
+- Regularization techniques.
 
 ---
 
-##  Future Development
+##  Repository Structure
 
-Planned experiments and extensions:
-
-- [ ] CNN architecture comparisons
-- [ ] Transfer Learning using MobileNetV2
-- [ ] Transfer Learning using ResNet
-- [ ] EfficientNet experiments
-- [ ] Grad-CAM visualization
-- [ ] Hyperparameter tuning
-- [ ] Advanced data augmentation
-- [ ] Improved dataset splitting and leakage analysis
-- [ ] Model comparison and benchmarking
-- [ ] Additional blood cell datasets
-- [ ] Disease-specific research datasets with appropriate labels
-- [ ] Object detection experiments
-- [ ] Computer Vision deployment using Flask or Django
+```text
+blood-cell-classification-cnn/
+│
+├── README.md
+├── blood_cell_classification_cnn.ipynb
+│
+└── results/
+    ├── training_performance.png
+    ├── confusion_matrix.png
+    ├── prediction_examples.png
+    └── cnn_architecture.png
+```
 
 ---
 
-##  Limitations & Responsible Use
+##  Limitations
 
-This project is an educational Deep Learning experiment using publicly available blood cell images.
+This project is an educational Deep Learning experiment involving publicly available microscopic blood cell images.
 
-The model classifies four white blood cell categories. It does **not** classify cancer, diagnose diseases, or determine whether a blood sample is medically normal or abnormal.
+The CNN classifies four white blood cell categories. It does not detect cancer, diagnose disease or determine whether blood samples are medically normal or abnormal.
 
-Model performance on this dataset does not establish clinical validity or generalization to real-world laboratory environments.
+Dataset augmentation, image-level data leakage and differences between laboratory datasets and real-world clinical images may influence model performance.
 
-The dataset contains augmented images, which may introduce risks of data leakage or overly optimistic evaluation if similar images are distributed across training and testing sets. Evaluation results must be interpreted carefully.
-
-This project is not intended for clinical decision-making, medical diagnosis or patient management.
+The results are not clinical validation and should not be used for medical diagnosis or decision-making.
 
 ---
 
-##  Dataset & References
+##  Dataset Reference
 
-- **Kaggle Dataset:** Blood Cell Images — Paul Mooney  
-  https://www.kaggle.com/datasets/paultimothymooney/blood-cells
+Mooney, Paul. *Blood Cell Images*. Kaggle.
 
-- **Original dataset acknowledgement referenced by the Kaggle dataset:** BCCD Dataset  
-  https://github.com/Shenggan/BCCD_Dataset
+https://www.kaggle.com/datasets/paultimothymooney/blood-cells
 
-Dataset access, attribution and licensing requirements should be verified against the dataset provider's current terms before redistribution.
+Dataset access, attribution and licensing requirements should be verified against the original dataset provider's terms.
 
 ---
 
-##  About This Repository
+## 👨‍💻 Author
 
-CNN-Learning-Lab is a personal learning and experimentation initiative focused on building practical knowledge of Deep Learning, Computer Vision and image-based machine learning systems.
-
-The repository will evolve as new experiments, implementations and research-oriented learning projects are added.
-
-**Learning. Experimenting. Building.**
+A practical Deep Learning and Computer Vision learning project exploring image classification, CNN architectures, preprocessing and model evaluation.
 
 ---
 
-*This repository is intended for educational purposes and experimentation. It is not a medical or clinical application.*
+**Learning | Experimentation | Computer Vision | Deep Learning**
+
+*This project is intended for educational and experimental purposes only. It is not a medical diagnostic system.*
