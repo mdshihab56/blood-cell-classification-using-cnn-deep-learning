@@ -43,6 +43,10 @@ The model classifies images into four white blood cell categories:
 | Monocyte | White blood cell involved in immune defense and cellular cleanup. |
 | Neutrophil | White blood cell involved in responding to infections and inflammation. |
 
+
+
+<img width="3840" height="1199" alt="Classification Category" src="https://github.com/user-attachments/assets/bcdc665e-953d-429b-b38f-66e1d42e6642" />
+
 ---
 
 ##  Dataset
