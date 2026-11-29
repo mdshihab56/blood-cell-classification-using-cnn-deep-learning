@@ -214,7 +214,8 @@ The visualization helps monitor learning behavior, convergence and potential ove
 
 ### Accuracy & Loss
 
-![CNN Training Performance](results/training_performance.png)
+<img width="1933" height="733" alt="TRaining Performance" src="https://github.com/user-attachments/assets/64f1b8a4-671b-497c-8e2b-2c56bb0ac146" />
+
 
 The graph illustrates the training and validation accuracy and loss curves across the training epochs.
 
@@ -238,7 +239,8 @@ The model is evaluated using the following metrics:
 
 The confusion matrix visualizes the distribution of correct and incorrect predictions across the four classes.
 
-![Confusion Matrix](results/confusion_matrix.png)
+<img width="891" height="704" alt="Confusion Matrix" src="https://github.com/user-attachments/assets/bdd66373-0c6a-45f1-ab50-1283ffce0bea" />
+
 
 *Add the generated confusion matrix after completing the evaluation.*
 
@@ -258,7 +260,8 @@ The notebook allows users to:
 
 ### Prediction Visualization
 
-![Prediction Examples](results/prediction_examples.png)
+<img width="568" height="703" alt="prediction_example" src="https://github.com/user-attachments/assets/b1ed196f-b89b-4cb3-9995-5a0a72d9cf28" />
+
 
 *Add prediction screenshots after running the notebook.*
 
